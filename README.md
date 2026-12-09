@@ -14,6 +14,7 @@
 | `lab1/` | Docker container как изолированный процесс | отчёт, стенд `stend/` |
 | `lab2/` | Docker image и writable layer | отчёт, проект `project/` |
 | `lab3/` | Сети Docker и Docker Compose | отчёт, проект `project/` |
+| `lab4/` | Docker Swarm и Docker registry | отчёт, проект `project/` |
 
 ## lab1
 
@@ -35,3 +36,10 @@
 
 - отчёт: [`lab3/Отчёт_ЛР3_Кущ.docx`](lab3/Отчёт_ЛР3_Кущ.docx), [`lab3/Отчёт_ЛР3_Кущ.pdf`](lab3/Отчёт_ЛР3_Кущ.pdf)
 - проект: [`lab3/project/`](lab3/project/)
+
+## lab4
+
+Docker Swarm: реплики, балансировка, самовосстановление, свой registry, rolling update и автоматический откат.
+
+- отчёт: [`lab4/Отчёт_ЛР4_Кущ.docx`](lab4/Отчёт_ЛР4_Кущ.docx), [`lab4/Отчёт_ЛР4_Кущ.pdf`](lab4/Отчёт_ЛР4_Кущ.pdf)
+- проект: [`lab4/project/`](lab4/project/)
