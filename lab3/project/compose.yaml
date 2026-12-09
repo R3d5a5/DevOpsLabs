@@ -1,0 +1,43 @@
+name: kushch-01
+
+services:
+  web:
+    build: .
+    image: kushch-01/probe:3.0
+    environment:
+      MARKER: sitelab
+      APP_PORT: "5001"
+      DATABASE_URL: postgresql://postgres:lab@db:5432/lab
+    ports:
+      - "8003:5001"
+    networks: [front, back]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: lab
+      POSTGRES_DB: lab
+    volumes:
+      - data:/var/lib/postgresql/data
+    networks: [back]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "localhost", "-U", "postgres"]
+      interval: 2s
+      retries: 30
+
+  redis:
+    image: redis:7-alpine
+    networks: [front]
+
+networks:
+  back:
+    ipam:
+      config:
+        - subnet: 10.21.0.0/24
+  front:
+
+volumes:
+  data:

@@ -13,6 +13,7 @@
 |---|---|---|
 | `lab1/` | Docker container как изолированный процесс | отчёт, стенд `stend/` |
 | `lab2/` | Docker image и writable layer | отчёт, проект `project/` |
+| `lab3/` | Сети Docker и Docker Compose | отчёт, проект `project/` |
 
 ## lab1
 
@@ -27,3 +28,10 @@
 
 - отчёт: [`lab2/Отчёт_ЛР2_Кущ.docx`](lab2/Отчёт_ЛР2_Кущ.docx), [`lab2/Отчёт_ЛР2_Кущ.pdf`](lab2/Отчёт_ЛР2_Кущ.pdf)
 - проект: [`lab2/project/`](lab2/project/)
+
+## lab3
+
+Своя bridge-сеть, встроенный DNS, публикация только приложения, `compose.yaml`, том, healthcheck и разделение на две сети.
+
+- отчёт: [`lab3/Отчёт_ЛР3_Кущ.docx`](lab3/Отчёт_ЛР3_Кущ.docx), [`lab3/Отчёт_ЛР3_Кущ.pdf`](lab3/Отчёт_ЛР3_Кущ.pdf)
+- проект: [`lab3/project/`](lab3/project/)
